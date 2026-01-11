@@ -10,6 +10,8 @@ from ..scoring.rank_engine import RankEngine
 from ..scoring.rank_schema import RankResponse
 
 
+import utils.transport
+import utils.session
 app = FastAPI(title="AI Job Intelligence API")
 
 app.add_middleware(
